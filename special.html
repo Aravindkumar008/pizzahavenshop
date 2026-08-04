@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Offers | Pizza Haven</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<style>
+    
+
+.offers{
+padding:60px 8%;
+text-align:center;
+}
+
+.offers h1{
+font-size:42px;
+color:#d62828;
+}
+
+.offers p{
+margin:15px 0 40px;
+color:#555;
+font-size:18px;
+}
+
+.offer-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.offer-card{
+background:#fff;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.offer-card:hover{
+transform:translateY(-8px);
+}
+
+.offer-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.offer-card h2{
+margin:15px;
+color:#222;
+}
+
+.offer-card p{
+padding:0 20px;
+color:#666;
+}
+
+.offer-card h3{
+margin:15px;
+color:#d62828;
+font-size:28px;
+}
+
+.offer-card button{
+background:#d62828;
+color:#fff;
+padding:12px 35px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin-bottom:20px;
+font-size:17px;
+}
+
+.offer-card button:hover{
+background:#ff6b00;
+}
+
+@media(max-width:768px){
+
+.offers h1{
+font-size:34px;
+}
+
+.offer-container{
+grid-template-columns:1fr;
+}
+
+}
+</style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+
+    <a class="navbar-brand" href="#">
+      🍕 PIZZA HAVEN
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="shop.html">Menu</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="special.html">Special Deals</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="chepizza.jpg">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<section class="offers">
+
+<h1>🔥 Best Combo Offers</h1>
+<p>Save more with our delicious combo meals!</p>
+
+<div class="offer-container">
+
+<div class="offer-card">
+<img src="pi pesi.jpg" alt="">
+<h2>Pizza + Burger + Pepsi</h2>
+<p>1 Medium Pizza, 1 Crispy Burger & 500ml Pepsi</p>
+<h3>₹499</h3>
+<a href="order.html"><button>Order Now</button></a>
+</div>
+
+<div class="offer-card">
+<img src="ppizza.jpg" alt="">
+<h2>2 Pizzas + Garlic Bread</h2>
+<p>2 Medium Pizzas with Garlic Bread</p>
+<h3>₹699</h3>
+<a href="order.html"><button>Order Now</button></a>
+</div>
+
+<div class="offer-card">
+<img src="pcoco.jpg" alt="">
+<h2>Pizza + Fries + Coke</h2>
+<p>1 Large Pizza, Fries & Coke</p>
+<br>
+<h3>₹599</h3>
+<a href="order.html"><button>Order Now</button></a>
+</div>
+
+<div class="offer-card">
+<img src="fam.jpg" alt="">
+<h2>Family Combo</h2>
+<p>2 Large Pizzas + 2 Burgers + 2 Pepsi</p>
+<br>
+<Br>
+<h3>₹999</h3>
+<a href="order.html"><button>Order Now</button></a>
+</div>
+<div class="offer-card">
+    <img src="chepizza.jpg" alt="">
+    <h2>🍕 Pizza + 🍗 Chicken Wings</h2>
+    <p>1 Medium Pizza, 6 Crispy Chicken Wings & 500ml Pepsi</p>
+    <h3>₹749</h3>
+    <a href="order.html"><button>Order Now</button></a>
+</div>
+
+<div class="offer-card">
+    <img src="garpi.jpg" alt="">
+    <h2>🍕 Pizza + 🍝 Pasta + 🧄 Garlic Bread</h2>
+    <p>1 Large Pizza, Creamy Pasta & Garlic Bread</p>
+    <h3>₹849</h3>
+    <a href="order.html"><button>Order Now</button></a>
+</div>
+
+</div>
+
+</section>
+<footer class="footer-box">
+<div class="container">
+<div class="row">
+
+<div class="col-md-4">
+<h3> PIZZA HAVEN</h3>
+<br>
+<br>
+
+<h3>What We Do</h3>
+<br>
+
+
+<p> Every slice is baked to perfection</p>
+<br>
+<p>📞 +91 9080764356</p>
+
+<p>✉️    PIZZAHAVEN@gmail.com</p>
+
+</div>
+<br>
+
+
+<div class="col-md-3">
+<h4>Products</h4>
+<p><a href="#">Margherita Pizza
+</a></p>
+<p><a href="#">Pepperoni Pizza
+</a></p>
+<p><a href="#">Veggie Supreme
+</a></p>
+<p><a href="#">BBQ Chicken Pizza
+</a></p>
+<p><a href="#">Cheese Burst Pizza</a></p>
+</div>
+
+<div class="col-md-3">
+<h4>Links</h4>
+<p><a href="index.html">Home</a></p>
+<p><a href="about.html">About</a></p>
+<p><a href="contact.html">Contact</a></p>
+
+
+
+</div>
+
+
+
+<div class="footer-bottom">
+© 2026 Pizza | All Rights Reserved
+<h5>Pizzahaven</h5>
+<p>Premium Food</p>
+</div>
+
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>

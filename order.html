@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<style>
+    .container1{
+    width:400px;
+    max-width:90%;
+    margin:50px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+h2{
+    text-align:center;
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0 18px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#2e7d32;
+    color:#fff;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+    </style>
+</head>
+<body>
+
+
+    <nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+
+    <a class="navbar-brand" href="#">
+      🍕 PIZZA HAVEN
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="shop.html">Menu</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="special.html">Special Deals</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="chepizza.jpg">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+    <div class="container1">
+
+<h2>Order Form</h2>
+
+<form>
+
+<label>Customer Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter phone number" required>
+
+<label>Select Pizza</label>
+<select required>
+<option>Margherita Pizza</option>
+<option>Pepperoni Pizza</option>
+<option>Veggie Supreme</option>
+<option>BBQ Chicken Pizza</option>
+<option>Cheese Burst Pizza</option>
+
+</select>
+
+<label>Quantity</label>
+<input type="number" min="1" value="1">
+
+<label>Delivery Address</label>
+<textarea rows="4" placeholder="Enter your address"></textarea>
+
+<button type="submit">Place Order</button>
+
+</form>
+
+</div>
+<br>
+<br>
+<br>
+<br>
+<footer class="footer-box">
+<div class="container">
+<div class="row">
+
+<div class="col-md-4">
+<h3> PIZZA HAVEN</h3>
+<br>
+<br>
+
+<h3>What We Do</h3>
+<br>
+
+
+<p> Every slice is baked to perfection</p>
+<br>
+<p>📞 +91 9080764356</p>
+
+<p>✉️    PIZZAHAVEN@gmail.com</p>
+
+</div>
+<br>
+
+
+<div class="col-md-3">
+<h4>Products</h4>
+<p><a href="#">Margherita Pizza
+</a></p>
+<p><a href="#">Pepperoni Pizza
+</a></p>
+<p><a href="#">Veggie Supreme
+</a></p>
+<p><a href="#">BBQ Chicken Pizza
+</a></p>
+<p><a href="#">*
+Cheese Burst Pizza</a></p>
+</div>
+
+<div class="col-md-3">
+<h4>Links</h4>
+<p><a href="index.html">Home</a></p>
+<p><a href="about.html">About</a></p>
+<p><a href="contact.html">Contact</a></p>
+
+
+
+</div>
+
+
+
+<div class="footer-bottom">
+© 2026 Pizza | All Rights Reserved
+<h5>Pizzahaven</h5>
+<p>Premium Food</p>
+</div>
+
+</div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+
+    
+</body>
+</html>
